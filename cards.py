@@ -31,6 +31,7 @@ def build_deck():
 
 current_deck = build_deck()
 
+#Tests while making
 if __name__ == "__main__":
 
     random.shuffle(current_deck)
