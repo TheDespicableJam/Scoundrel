@@ -1,3 +1,5 @@
+import random
+
 ranks = {
     11:"Jack",
     12:"Queen",
@@ -26,5 +28,11 @@ def build_deck():
             card = Card(i, suit)
             deck.append(card)
     return deck
+
 current_deck = build_deck()
-print(current_deck, len(current_deck))
+
+if __name__ == "__main__":
+
+    random.shuffle(current_deck)
+
+    print(current_deck)
